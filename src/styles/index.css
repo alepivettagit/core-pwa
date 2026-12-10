@@ -1,0 +1,455 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* TEMA SCURO (DEFAULT) - Warm Obsidian & Soft Butter */
+    color-scheme: dark;
+    --bg: #0F0E0C;
+    --surface-1: #181613;
+    --surface-2: #221F1A;
+    --surface-3: #2C2822;
+    --nav-bg: rgba(24, 22, 19, 0.95);
+    --bg-atmosphere: none;
+    --border: rgba(255, 244, 214, 0.08);
+    --border-strong: rgba(255, 244, 214, 0.16);
+    --text: #F7F4EC;
+    --text-secondary: #B8B0A0;
+    --text-muted: #827B6D;
+    --primary: #E8C55A;
+    --primary-hover: #DFB63F;
+    --primary-text: #F0D578;
+    --on-primary: #181510;
+    --success: #6BC492;
+    --warning: #E8C55A;
+    --danger: #E5737B;
+    --info: #6EB5C9;
+    --mod-liste: #5BB5A8;
+    --mod-impegni: #E89B6C;
+    --mod-portafoglio: #6BC492;
+    --mod-palestra: #C88EA7;
+    --shadow-card: inset 0 1px 0 0 rgba(255, 244, 214, 0.08), 0 0 0 1px rgba(255, 244, 214, 0.06);
+  }
+
+  [data-theme="light"] {
+    /* TEMA CHIARO - Warm Linen & Soft Canary */
+    color-scheme: light;
+    --bg: #FAF7F0;
+    --surface-1: #FFFFFF;
+    --surface-2: #F3EFE4;
+    --surface-3: #E8E1CF;
+    --nav-bg: rgba(255, 255, 255, 0.95);
+    --bg-atmosphere: none;
+    --border: rgba(28, 25, 23, 0.08);
+    --border-strong: rgba(28, 25, 23, 0.15);
+    --text: #1C1917;
+    --text-secondary: #57534E;
+    --text-muted: #8A837A;
+    --primary: #F0CC5C;
+    --primary-hover: #E5BC40;
+    --primary-text: #8A6200;
+    --on-primary: #1C1917;
+    --success: #15803D;
+    --warning: #B45309;
+    --danger: #BE123C;
+    --info: #0E7490;
+    --mod-liste: #0F766E;
+    --mod-impegni: #C25E28;
+    --mod-portafoglio: #15803D;
+    --mod-palestra: #9D3B68;
+    --shadow-card: 0 0 0 1px rgba(28, 25, 23, 0.06), 0 1px 2px -1px rgba(28, 25, 23, 0.06), 0 2px 4px 0 rgba(28, 25, 23, 0.04);
+  }
+
+  [data-theme="yellow"] {
+    /* TEMA GIALLO - Solaris Warm Canary & Espresso Ink */
+    color-scheme: light;
+    --bg: #FEF3C7;
+    --surface-1: #FFFBEB;
+    --surface-2: #FDE68A;
+    --surface-3: #FCD34D;
+    --nav-bg: rgba(254, 243, 199, 0.94);
+    --bg-atmosphere: radial-gradient(circle at 18% 12%, rgba(251, 191, 36, 0.28), transparent 48%), radial-gradient(circle at 86% 85%, rgba(245, 158, 11, 0.18), transparent 52%);
+    --border: rgba(146, 64, 14, 0.13);
+    --border-strong: rgba(146, 64, 14, 0.25);
+    --text: #291D05;
+    --text-secondary: #5C430D;
+    --text-muted: #8A6A22;
+    --primary: #D97706;
+    --primary-hover: #B45309;
+    --primary-text: #92400E;
+    --on-primary: #FFFBEB;
+    --success: #15803D;
+    --warning: #B45309;
+    --danger: #B91C1C;
+    --info: #0369A1;
+    --mod-liste: #0D9488;
+    --mod-impegni: #EA580C;
+    --mod-portafoglio: #15803D;
+    --mod-palestra: #BE185D;
+    --shadow-card: 0 0 0 1px rgba(146, 64, 14, 0.10), 0 4px 12px -2px rgba(217, 119, 6, 0.12);
+  }
+
+  [data-theme="futuristic"] {
+    /* TEMA FUTURISTICO - Obsidian Cyber-Deck (Black & Electric Blue) */
+    color-scheme: dark;
+    --bg: #040711;
+    --surface-1: #0A1124;
+    --surface-2: #101B38;
+    --surface-3: #182750;
+    --nav-bg: rgba(7, 12, 27, 0.92);
+    --bg-atmosphere:
+      radial-gradient(circle at 15% 15%, rgba(0, 212, 255, 0.10), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(59, 130, 246, 0.12), transparent 50%),
+      linear-gradient(rgba(56, 189, 248, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56, 189, 248, 0.035) 1px, transparent 1px);
+    --border: rgba(56, 189, 248, 0.16);
+    --border-strong: rgba(56, 189, 248, 0.34);
+    --text: #E6F4FF;
+    --text-secondary: #93B4D8;
+    --text-muted: #5B7CA6;
+    --primary: #00D4FF;
+    --primary-hover: #38BDF8;
+    --primary-text: #38BDF8;
+    --on-primary: #031024;
+    --success: #34D399;
+    --warning: #38BDF8;
+    --danger: #FB7185;
+    --info: #60A5FA;
+    --mod-liste: #22D3EE;
+    --mod-impegni: #60A5FA;
+    --mod-portafoglio: #34D399;
+    --mod-palestra: #818CF8;
+    --shadow-card: inset 0 1px 0 0 rgba(56, 189, 248, 0.22), 0 0 0 1px rgba(56, 189, 248, 0.14), 0 8px 24px -8px rgba(0, 212, 255, 0.16);
+  }
+
+  [data-theme="multicolor"] {
+    /* TEMA MULTICOLOR - Chromatic Studio (Vivid & Expressive) */
+    color-scheme: light;
+    --bg: #F5F3FF;
+    --surface-1: #FFFFFF;
+    --surface-2: #EDE9FE;
+    --surface-3: #E0E7FF;
+    --nav-bg: rgba(255, 255, 255, 0.92);
+    --bg-atmosphere:
+      radial-gradient(circle at 10% 10%, rgba(236, 72, 153, 0.14), transparent 42%),
+      radial-gradient(circle at 90% 18%, rgba(6, 182, 212, 0.14), transparent 42%),
+      radial-gradient(circle at 50% 90%, rgba(249, 115, 22, 0.12), transparent 48%);
+    --border: rgba(99, 102, 241, 0.14);
+    --border-strong: rgba(139, 92, 246, 0.28);
+    --text: #1E1B4B;
+    --text-secondary: #4338CA;
+    --text-muted: #6D6898;
+    --primary: #EC4899;
+    --primary-hover: #DB2777;
+    --primary-text: #BE185D;
+    --on-primary: #FFFFFF;
+    --success: #059669;
+    --warning: #D97706;
+    --danger: #E11D48;
+    --info: #0284C7;
+    --mod-liste: #06B6D4;
+    --mod-impegni: #F97316;
+    --mod-portafoglio: #10B981;
+    --mod-palestra: #8B5CF6;
+    --shadow-card: 0 0 0 1px rgba(139, 92, 246, 0.12), 0 6px 16px -4px rgba(236, 72, 153, 0.10), 0 2px 6px -1px rgba(6, 182, 212, 0.10);
+  }
+
+  /* Reset e impostazioni di accessibilità */
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-size-adjust: 100%;
+    background-color: var(--bg);
+    color: var(--text);
+    overscroll-behavior-y: none;
+  }
+
+  /* Evidenziazione testo col mouse ad alto contrasto (testo scuro su giallo leggero) */
+  ::selection {
+    background-color: var(--primary);
+    color: var(--on-primary);
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overscroll-behavior-y: none;
+    -webkit-overflow-scrolling: touch;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Zero tap delay per WebKit / iOS Safari su tutti i target interattivi */
+  html, body, button, a, input, select, textarea, [role="button"] {
+    touch-action: manipulation;
+  }
+
+  /* Prevenzione menu contestuale lente e selezione testo involontaria su pulsanti touch */
+  .pressable, button, [role="button"], nav {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  input, textarea {
+    -webkit-user-select: auto;
+    user-select: auto;
+  }
+
+  /* Reset autofill browser: preserva sfondi caldi e leggibilità */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover, 
+  input:-webkit-autofill:focus, 
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #221F1A inset !important;
+    -webkit-text-fill-color: #F7F4EC !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  [data-theme="light"] input:-webkit-autofill,
+  [data-theme="light"] input:-webkit-autofill:hover, 
+  [data-theme="light"] input:-webkit-autofill:focus, 
+  [data-theme="light"] input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #F3EFE4 inset !important;
+    -webkit-text-fill-color: #1C1917 !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  [data-theme="yellow"] input:-webkit-autofill,
+  [data-theme="yellow"] input:-webkit-autofill:hover,
+  [data-theme="yellow"] input:-webkit-autofill:focus,
+  [data-theme="yellow"] input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #FDE68A inset !important;
+    -webkit-text-fill-color: #291D05 !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  [data-theme="futuristic"] input:-webkit-autofill,
+  [data-theme="futuristic"] input:-webkit-autofill:hover,
+  [data-theme="futuristic"] input:-webkit-autofill:focus,
+  [data-theme="futuristic"] input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #101B38 inset !important;
+    -webkit-text-fill-color: #E6F4FF !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  [data-theme="multicolor"] input:-webkit-autofill,
+  [data-theme="multicolor"] input:-webkit-autofill:hover,
+  [data-theme="multicolor"] input:-webkit-autofill:focus,
+  [data-theme="multicolor"] input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #EDE9FE inset !important;
+    -webkit-text-fill-color: #1E1B4B !important;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  /* Numeri tabulari per valute, percentuali, date e contatori */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Focus visibile solo da tastiera (:focus-visible) */
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  /* Prevenzione auto-zoom di iOS Safari / PWA sugli input (<16px) su schermi mobile */
+  @media (max-width: 639px) {
+    input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not(#tx-amount),
+    select,
+    textarea {
+      font-size: 16px;
+    }
+  }
+}
+
+/* Gestione delle Safe Area per iPhone e notch/Dynamic Island */
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 12px);
+}
+.safe-bottom-nav {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 6px);
+}
+.safe-top {
+  padding-top: calc(env(safe-area-inset-top, 0px) + 0.5rem);
+}
+.safe-x {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+.safe-main-x {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+@media (min-width: 640px) {
+  .safe-main-x {
+    padding-right: 0px;
+  }
+}
+
+/* Padding inferiore per contenuti scorrevoli */
+.safe-bottom-content {
+  padding-bottom: 1rem;
+}
+@media (min-width: 640px) {
+  .safe-bottom-content {
+    padding-bottom: 1.5rem;
+  }
+}
+
+/* Offset per pulsanti di azione fluttuanti (FAB) sopra BottomNav su mobile e a sinistra della Sidebar su desktop/landscape */
+.safe-bottom-fab {
+  bottom: calc(44px + max(env(safe-area-inset-bottom, 0px), 6px) + 1rem);
+  right: max(env(safe-area-inset-right, 0px), 1.25rem);
+}
+@media (min-width: 640px) {
+  .safe-bottom-fab {
+    bottom: max(env(safe-area-inset-bottom, 0px), 1.5rem);
+    right: calc(4rem + env(safe-area-inset-right, 0px) + 1.5rem);
+  }
+}
+
+/* Offset per notifiche Toast sopra BottomNav su mobile e a sinistra della Sidebar su desktop/landscape */
+.safe-bottom-toast {
+  bottom: calc(44px + max(env(safe-area-inset-bottom, 0px), 6px) + 1rem);
+}
+@media (min-width: 640px) {
+  .safe-bottom-toast {
+    bottom: max(env(safe-area-inset-bottom, 0px), 1.5rem);
+    right: calc(4rem + env(safe-area-inset-right, 0px) + 1.5rem);
+  }
+}
+
+/* Padding inferiore per fogli modali (Sheet) su iPhone */
+.safe-bottom-sheet {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 1rem);
+}
+@media (min-width: 640px) {
+  .safe-bottom-sheet {
+    padding-bottom: 1.25rem;
+  }
+}
+
+/* Layer neutro (evita artefatti di tiling GPU su Chromium/Windows) */
+.gpu-layer {
+}
+
+/* Scorrimento inerziale nativo WebKit con contenimento scroll */
+.momentum-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+/* Nasconde le scrollbar mantenendo lo scorrimento fluido */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Transizione cromatica piatta sui controlli interattivi senza promozione layer GPU */
+.pressable {
+  transition-property: background-color, border-color, color, opacity;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+.pressable:active {
+  opacity: 0.85;
+}
+
+/* Sfondo atmosferico per tema (griglia futuristica, aura multicolor, luce gialla) */
+.app-bg-atmosphere {
+  background-color: var(--bg);
+  background-image: var(--bg-atmosphere);
+  background-attachment: local;
+}
+[data-theme="futuristic"] .app-bg-atmosphere {
+  background-size: auto, auto, 28px 28px, 28px 28px;
+}
+
+/* Rifinitura Hardware Top Highlight adattata a ciascun tema */
+.top-highlight {
+  border-top: 1px solid rgba(255, 244, 214, 0.12);
+  border-left: 1px solid rgba(255, 244, 214, 0.05);
+  border-right: 1px solid rgba(255, 244, 214, 0.05);
+  border-bottom: 1px solid rgba(255, 244, 214, 0.05);
+}
+[data-theme="light"] .top-highlight {
+  border-top: 1px solid rgba(28, 25, 23, 0.09);
+  border-left: 1px solid rgba(28, 25, 23, 0.05);
+  border-right: 1px solid rgba(28, 25, 23, 0.05);
+  border-bottom: 1px solid rgba(28, 25, 23, 0.05);
+}
+[data-theme="yellow"] .top-highlight {
+  border-top: 1px solid rgba(217, 119, 6, 0.25);
+  border-left: 1px solid rgba(217, 119, 6, 0.12);
+  border-right: 1px solid rgba(217, 119, 6, 0.12);
+  border-bottom: 1px solid rgba(217, 119, 6, 0.14);
+}
+[data-theme="futuristic"] .top-highlight {
+  border-top: 1px solid rgba(0, 212, 255, 0.34);
+  border-left: 1px solid rgba(56, 189, 248, 0.14);
+  border-right: 1px solid rgba(56, 189, 248, 0.14);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+}
+[data-theme="multicolor"] .top-highlight {
+  border-top: 1px solid rgba(236, 72, 153, 0.22);
+  border-left: 1px solid rgba(6, 182, 212, 0.14);
+  border-right: 1px solid rgba(139, 92, 246, 0.14);
+  border-bottom: 1px solid rgba(249, 115, 22, 0.14);
+}
+
+/* Checkbox Squircle stile Things 3: micro-bounce elastico */
+.squircle-check {
+  border-radius: 7px;
+  transition: transform 140ms cubic-bezier(0.34, 1.56, 0.64, 1), background-color 150ms ease, border-color 150ms ease;
+}
+.squircle-check:active {
+  transform: scale(0.9);
+}
+
+/* Transizione morbida di completamento testo */
+.task-strike-through {
+  position: relative;
+  transition: color 200ms ease, opacity 200ms ease;
+}
+.task-strike-through.completed {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(148, 163, 184, 0.5);
+  opacity: 0.65;
+}
+
+@keyframes toastCountdown {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+/* Rispetto delle preferenze di riduzione del movimento (accessibilità) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
